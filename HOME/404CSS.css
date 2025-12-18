@@ -1,0 +1,72 @@
+body {
+    font-family: "arial";
+    height: auto;
+    margin: 0;
+    padding: 0;
+    max-width: 585px;
+    overflow-x: hidden;
+    background-color: #000000;
+  }
+  * {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    
+   /* box-shadow: 0 0 0 3px red inset;*/
+  
+  }
+  /*POLICE*/
+  @font-face {
+    font-family: 'dorableregular';
+    src: url('../../CODE\ DU\ SITE/dorable-webfont.woff2') format('woff2'),
+         url('../../CODE\ DU\ SITE/dorable-webfont.woff') format('woff');
+    font-weight: normal;
+    font-style: normal;
+
+}
+
+h1{
+    color: #33ccff;
+    font-family: "dorableregular";
+    position: absolute;
+    font-size: 1700%;
+    letter-spacing: 4px;
+    top: 15%;
+    left: 38%;
+    text-align: center;
+}
+h2{
+    color: #000000;
+    font-family: "arial";
+    position: absolute;
+    font-size: 300%;
+    top: 45%;
+    left: 35%;
+    letter-spacing: 4px;
+    text-align: center;
+}
+.refaire{
+    position: absolute;
+    left: 46.5%;
+    top: 56.5%;
+    border-radius: 100px;
+    font-size: 1rem;
+  padding: 1rem 1rem;
+    border-style: solid ;
+    border-color: #000000;
+}
+
+.bloc{
+  position: relative;
+  height: 923px;
+  width: 1980px;
+  color: crimson;
+  object-fit: cover;
+}
+
+.video {
+  position: absolute;
+  height: 923px;
+  width: 1980px;
+  object-fit: contain;
+}

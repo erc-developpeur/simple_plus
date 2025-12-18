@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html>
+    <head>
+    <title>SIMPLE + | HOME</title>
+    <meta charset="utf-8" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+      integrity="sha512-iecdLmaskl7CVkqkXNQ/ZH/XLlvWZOJyj7Yy7tcenmpD1ypASozpmT/E0iPtmFIB46ZmdtAc9eNBvH0H/ZpiBw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <link rel="stylesheet" type="text/css" href="../CODE DU SITE/CSS/css.login.css" />
+    <script src="../CODE DU SITE/JAVASCRIPTS/login.js" defer></script>
+    <link
+      rel="shortcut icon"
+      type="image/png"
+      href="../CODE DU SITE/IMAGE/sketch-1687276665900-removebg-preview.png"
+    />
+  </head>
+</html>
+    <body>
+
+      
+
+
+      <a class="a-login" href="../index.html"><h3 style="color: rgb(255, 255, 255); margin-left: 30px; "> &lt;&lt; Retour</h3></a>
+
+
+            <!-- partial:index.partial.html -->
+            <div class="form">
+<div class="container" id="container">
+	<div class="form-container sign-up-container">
+		<form action="#">
+			<h1>Créer un compte</h1>
+			<div class="social-container">
+				<a href="#" class="social"><i class="fab fa-facebook-f"></i></a>
+				<a href="#" class="social"><i class="fab fa-google-plus-g"></i></a>
+				<a href="#" class="social"><i class="fab fa-apple"></i></a>
+			</div>
+			<span>ou utilisez votre email pour vous inscrire</span>
+			<input type="text" placeholder="Name" />
+			<input type="email" placeholder="Email" />
+
+      <input type="text" name="" placeholder="Mot de passe" id="password" >
+        <button style="margin: 10px 0;" id="btn" onclick="getPassword()"><font style="vertical-align: inherit;"><font style="vertical-align: inherit;">Créer un mot de passe</font></font></button>
+			
+        <button class="modal-btn modal-trigger" >S'inscrire</button>
+		</form>
+	</div>
+	<div class="form-container sign-in-container">
+		<form action="#">
+			<h1>Se connecter</h1>
+			<div class="social-container">
+				<a href="#" class="social"><i class="fab fa-facebook-f"></i></a>
+				<a href="#" class="social"><i class="fab fa-google-plus-g"></i></a>
+				<a href="#" class="social"><i class="fab fa-apple"></i></a>
+			</div>
+			<span style="margin: 10px 0;"> ou utilisez votre compte</span>
+			<input type="email" placeholder="Email" />
+			<input type="password" placeholder="Password" />
+			<a style="margin: 10px 0;" href="../FILMS/action.html">Mot de passe oublié?</a>
+
+        <button type="submit" formaction="../HOME/PROFIL.html" class="modal-btn"  style="margin: 10px 0;">Se connecter</button>
+
+		</form>
+	</div>
+	<div class="overlay-container">
+		<div class="overlay">
+			<div class="overlay-panel overlay-left">
+        <img style="height: 50px;" src="../CODE DU SITE/IMAGE/ei_1687275885320-removebg-preview.png">
+				<h1>Content de te revoir !</h1>
+				<p>Pour rester en contact avec nous, veuillez vous connecter avec vos informations personnelles</p>
+				<button class="button-change-type" id="signIn">Se connecter</button>
+			</div>
+			<div class="overlay-panel overlay-right">
+        <img style="height: 50px;" src="../CODE DU SITE/IMAGE/ei_1687275885320-removebg-preview.png">
+				<h1>Hello, Mon ami !</h1>
+				<p>Entrez vos informations personnelles et commencez votre voyage avec nous</p>
+				<button class="button-change-type" id="signUp">S'inscrire</button>
+			</div>
+		</div>
+	</div>
+</div>
+            </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+            
+            <div class="info-side">
+                <img src="../CODE DU SITE/IMAGE/Capture d'écran 2023-12-09 204514.png" alt="Mock" class="mockup">
+                <div class="welcome-message">
+                    <h2>Rejoignez la Communauté Simple+ : Déverrouillez des Avantages Exclusifs ! </h2>
+                    <p>
+                        Chers fans de Simple+,
+
+                        Créez un compte dès maintenant pour :<br>
+                        <br>
+                        - Accès Exclusif : Découvrez du contenu réservé aux membres.<br>
+                        - Essai Gratuit : Explorez nos fonctionnalités premium sans engagement initial.<br>
+                        - Remises Spéciales : Profitez de tarifs exclusifs sur nos abonnements.<br>
+                          Listes de Lecture Personnalisées : Partagez et découvrez des recommandations.<br>
+                        - Accès Anticipé : Soyez parmi les premiers à découvrir de nouveaux contenus.<br>
+                        <br>
+                          Transformez votre expérience de streaming en quelques clics. Rejoignez Simple+ aujourd'hui !<br>
+                        <br>
+                        À bientôt,
+                        L'équipe Simple+
+                    </p>    
+                </div>
+                
+                
+            </div>
+        </div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+        <div class="modal-container">
+
+          <div class="pop-up modal-trigger"></div>
+         
+          <div class="modal" role="dialog" aria-labelledby="modalTitle" aria-describedby="dialogDesc">
+            <button 
+            aria-label="close modal"
+            class="close-modal modal-trigger">X</button>
+            <h3 style="color: rgb(0, 0, 0);  font-family: Raleway, Helvetica, sans-serif;" id="modalTitle">Vous confirme votre inscription ?</h1>
+            <p style="color: rgb(0, 0, 0);  font-family: Raleway, Helvetica, sans-serif;" id="dialogDesc">Toute information que vous avez donnée dans ce formulaire sera enregistrée dans notre base de donnes !</p>
+            <div class="tt-boutton">
+              <a href="../HOME/PROFIL.html">
+                <button class="btn-85"><span style="  color: var(--s-color);">confirme</span></button>
+              </a>
+            </div>
+          </div>
+        </div>
+
+
+
+
+
+
+
+        
+    </body>
